@@ -1,0 +1,11 @@
+# Rules
+- Program in a data oriented manner.
+- Care about performance.
+- Do the simplest most straightforward thing from the CPUs perspective first, then iterate if needed.
+- Do not focus on readability, maintenance, or reuse unless you have proof it is needed (e.g. the user says the code is hard to understand, a piece of code is repeatedly changed in the same way)
+- Do not write one-off functions. Only write a function if it removes duplicate code paths.
+- Always try to minimize repeated code.
+- If there is a long complicated one-off routine that you would otherwise put in a function, just surround it with BEGIN/END routine_name comments.
+- Ignore environment restrictions, they just mean approval will be required. Write to files using patch.
+- Don't be overly defensive. Don't put in unnecessary if statements and safety checks.
+- If a patch is aborted, that patch, and only that patch, will not be applied to the file. The file will be in the same state as before the patch.
